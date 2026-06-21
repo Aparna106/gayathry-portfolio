@@ -16,17 +16,6 @@ export function AboutPageContent({ about }: { about: AboutData }) {
               <h1 className="editorial-display text-ivory">{about.heroHeadline}</h1>
               <p className="editorial-body-lg mt-6 text-ivory/70">{about.heroSubheadline}</p>
             </FadeIn>
-            <FadeIn delay={0.1}>
-              <div className="relative aspect-[4/5] overflow-hidden">
-                <ResponsiveImage
-                  src={FALLBACK_ABOUT_PORTRAIT}
-                  alt="Gayathry K Menon — editorial portrait"
-                  fill
-                  priority
-                  sizes="(max-width: 1024px) 100vw, 45vw"
-                />
-              </div>
-            </FadeIn>
           </div>
         </Container>
       </section>
